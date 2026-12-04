@@ -7,7 +7,7 @@
 
 <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
 
-- I studied Software Development at IDRA.
+- I graduated with a degree in Software Development from IDRA.
 - I love learning and improving my projects.  
 -  Currently looking for my first job experience in tech.  
 
